@@ -1,0 +1,1350 @@
+/* ==========================================================================
+   MODERN SAAS WORKSPACE OVERRIDES (Linear / Vercel aesthetic)
+   Cleanly upgrades Sidebar, TopHeader, Dashboard, Cards, Modals & Backlog
+   ========================================================================== */
+
+/* App layout */
+.wms-dashboard-layout,
+.wms-container,
+.wms-main-content {
+  background: var(--bg-app) !important;
+  color: var(--text-primary) !important;
+  font-family: var(--font-sans) !important;
+}
+
+.wms-main-content {
+  padding-bottom: 48px;
+}
+
+/* ---------------- Sidebar ---------------- */
+.wms-sidebar {
+  background: var(--bg-surface) !important;
+  border-right: 1px solid var(--border-subtle) !important;
+  display: flex !important;
+  flex-direction: column !important;
+  width: 256px !important;
+  padding: 16px 12px !important;
+  box-shadow: none !important;
+}
+
+.saas-sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px 18px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid var(--border-subtle);
+  cursor: pointer;
+}
+
+.saas-sidebar-logo {
+  height: 32px;
+  width: auto;
+  object-fit: contain;
+}
+
+.saas-sidebar-brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.saas-sidebar-title {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+}
+
+.saas-sidebar-tag {
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.wms-sidebar-nav {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 8px 0 !important;
+}
+
+.saas-nav-section-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  padding: 6px 12px 8px;
+}
+
+.wms-nav-item {
+  width: 100%;
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  padding: 9px 12px !important;
+  margin: 0 !important;
+  border-radius: var(--radius-md) !important;
+  border: 1px solid transparent !important;
+  background: transparent !important;
+  color: var(--text-secondary) !important;
+  font-family: var(--font-sans) !important;
+  font-size: 0.875rem !important;
+  font-weight: 500 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.15s ease !important;
+}
+
+.wms-nav-item:hover {
+  background: var(--bg-hover) !important;
+  color: var(--text-primary) !important;
+}
+
+.wms-nav-item.active {
+  background: var(--accent-soft) !important;
+  color: var(--accent) !important;
+  border-color: rgba(249, 115, 22, 0.2) !important;
+  font-weight: 600 !important;
+}
+
+.wms-nav-icon {
+  font-size: 1.2rem !important;
+  margin-right: 0 !important;
+  flex-shrink: 0;
+}
+
+.saas-sidebar-footer {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.saas-profile-tile {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  background: transparent;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.15s ease;
+}
+
+.saas-profile-tile:hover {
+  background: var(--bg-hover);
+  border-color: var(--border-subtle);
+}
+
+.saas-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f97316, #ea580c);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.saas-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.saas-profile-meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.saas-profile-name {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.saas-profile-role {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.saas-logout-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background: transparent;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: all 0.15s ease;
+}
+
+.saas-logout-btn:hover {
+  background: var(--danger-soft);
+  border-color: rgba(239, 68, 68, 0.3);
+  color: var(--danger);
+}
+
+/* ---------------- Top Header ---------------- */
+.saas-top-header {
+  height: 62px !important;
+  padding: 0 24px !important;
+  background: color-mix(in srgb, var(--bg-surface) 85%, transparent) !important;
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-subtle) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  box-shadow: none !important;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.saas-header-left,
+.saas-header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.saas-date-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+.saas-icon-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-md) !important;
+  border: 1px solid var(--border-subtle) !important;
+  background: var(--bg-surface) !important;
+  color: var(--text-secondary) !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: none !important;
+  transition: all 0.15s ease;
+}
+
+.saas-icon-btn:hover {
+  color: var(--text-primary) !important;
+  border-color: var(--border-strong) !important;
+  background: var(--bg-elevated) !important;
+}
+
+.saas-btn-primary {
+  height: 36px;
+  padding: 0 14px;
+  border-radius: var(--radius-md);
+  border: none;
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.saas-btn-primary:hover {
+  background: var(--accent-hover);
+}
+
+.saas-btn-ghost,
+.saas-btn-ghost-sm {
+  height: 36px;
+  padding: 0 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-strong);
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.saas-btn-ghost-sm {
+  height: 30px;
+  padding: 0 10px;
+  font-size: 0.78rem;
+}
+
+.saas-btn-ghost:hover,
+.saas-btn-ghost-sm:hover {
+  background: var(--bg-hover);
+}
+
+.saas-btn-danger {
+  height: 36px;
+  padding: 0 14px;
+  border-radius: var(--radius-md);
+  border: none;
+  background: var(--danger);
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.saas-btn-danger:hover {
+  filter: brightness(0.92);
+}
+
+.saas-btn-danger-ghost {
+  height: 30px;
+  padding: 0 10px;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  background: var(--danger-soft);
+  color: var(--danger);
+  font-size: 0.78rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.saas-icon-btn-sm {
+  width: 30px;
+  height: 30px;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.saas-icon-btn-sm.danger:hover {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+/* ---------------- Dashboard KPIs & Panels ---------------- */
+.saas-dashboard {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.saas-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 1024px) {
+  .saas-kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .saas-kpi-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.saas-kpi-card {
+  text-align: left;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  cursor: pointer;
+  transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.saas-kpi-card:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.saas-kpi-card.is-accent {
+  border-color: rgba(249, 115, 22, 0.28);
+  background: linear-gradient(180deg, var(--accent-soft) 0%, var(--bg-surface) 65%);
+}
+
+.saas-kpi-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.saas-kpi-label {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.saas-kpi-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-md);
+  background: var(--bg-elevated);
+  color: var(--accent);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.saas-kpi-value {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+  line-height: 1.1;
+  margin-bottom: 12px;
+}
+
+.saas-kpi-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  padding-top: 10px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.saas-dashboard-panels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .saas-dashboard-panels {
+    grid-template-columns: 1fr;
+  }
+}
+
+.saas-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.saas-panel-header {
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.saas-panel-header:hover {
+  background: var(--bg-subtle);
+}
+
+.saas-panel-title-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.saas-panel-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-md);
+  background: var(--accent-soft);
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.saas-panel-icon.is-danger {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.saas-panel-title {
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.saas-panel-sub {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.saas-panel-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.saas-chevron {
+  color: var(--text-muted);
+  transition: transform 0.2s ease;
+}
+
+.saas-chevron.open {
+  transform: rotate(180deg);
+}
+
+.saas-panel-body {
+  padding: 12px 20px 20px;
+  border-top: 1px solid var(--border-subtle);
+  max-height: 420px;
+  overflow-y: auto;
+}
+
+.saas-empty-text {
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  padding: 20px 0;
+}
+
+.saas-activity-list,
+.saas-backlog-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.saas-activity-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+}
+
+.saas-activity-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  flex-shrink: 0;
+}
+
+.saas-activity-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.saas-activity-text {
+  font-size: 0.85rem;
+  color: var(--text-primary);
+  line-height: 1.4;
+}
+
+.saas-activity-time {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
+.saas-backlog-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+}
+
+.saas-backlog-order {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.saas-backlog-title {
+  font-size: 0.86rem;
+  color: var(--text-primary);
+  margin-top: 2px;
+}
+
+.saas-pill {
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.saas-pill.is-danger {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.saas-pill.is-warning {
+  background: var(--warning-soft);
+  color: var(--warning);
+}
+
+/* ---------------- Legacy Cards, Headings, Search, Modals Upgrade ---------------- */
+.wms-view-header h1,
+.wms-view-title,
+.wms-page-title {
+  font-family: var(--font-display) !important;
+  letter-spacing: -0.025em !important;
+  text-transform: none !important;
+  color: var(--text-primary) !important;
+}
+
+.wms-card,
+.wms-warehouse-card-dark,
+.wms-driver-card-dark,
+.wms-shipment-card-dark {
+  background: var(--bg-surface) !important;
+  border: 1px solid var(--border-subtle) !important;
+  border-radius: var(--radius-lg) !important;
+  box-shadow: var(--shadow-sm) !important;
+  transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease !important;
+}
+
+.wms-card:hover {
+  border-color: var(--border-strong) !important;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md) !important;
+}
+
+.wms-details-btn-compact,
+.wms-btn,
+.wms-primary-btn {
+  border-radius: var(--radius-md) !important;
+  font-family: var(--font-sans) !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+  box-shadow: none !important;
+}
+
+.wms-search-input,
+.wms-filter-select,
+.wms-input {
+  background: var(--bg-surface) !important;
+  border: 1px solid var(--border-strong) !important;
+  border-radius: var(--radius-md) !important;
+  color: var(--text-primary) !important;
+  font-family: var(--font-sans) !important;
+}
+
+.wms-search-input:focus,
+.wms-filter-select:focus,
+.wms-input:focus {
+  outline: none !important;
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 0 3px var(--accent-ring) !important;
+}
+
+/* Modals */
+.wms-logout-modal-overlay,
+.wms-modal-overlay {
+  background: rgba(0, 0, 0, 0.65) !important;
+  backdrop-filter: blur(6px);
+}
+
+.wms-logout-modal,
+.wms-modal,
+.wms-modal-content {
+  background: var(--bg-surface) !important;
+  border: 1px solid var(--border-strong) !important;
+  border-radius: var(--radius-xl) !important;
+  box-shadow: var(--shadow-lg) !important;
+  color: var(--text-primary) !important;
+  overflow: hidden;
+}
+
+.wms-logout-modal-header {
+  background: transparent !important;
+  color: var(--text-primary) !important;
+  font-family: var(--font-display) !important;
+  font-size: 1.1rem !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.02em !important;
+  padding: 20px 22px 8px !important;
+  border-bottom: none !important;
+  text-align: left !important;
+}
+
+.wms-logout-modal-body {
+  color: var(--text-secondary) !important;
+  font-size: 0.9rem !important;
+  padding: 6px 22px 20px !important;
+  text-align: left !important;
+}
+
+.wms-logout-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 14px 22px !important;
+  border-top: 1px solid var(--border-subtle);
+  background: var(--bg-subtle);
+}
+
+/* ==========================================================================
+   RESPONSIVE MODALS, DIALOGS, TOAST ALERTS & CARD GRID FIXES
+   ========================================================================== */
+
+/* Compact boxy card grid — prevents single cards from stretching too wide */
+.wms-card-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 300px)) !important;
+  gap: 16px !important;
+  width: 100% !important;
+  justify-content: start !important;
+}
+
+.wms-shipment-card-dark,
+.wms-warehouse-card-dark,
+.wms-driver-card-dark {
+  min-width: 0 !important;
+  width: 100% !important;
+  overflow: hidden !important;
+}
+
+/* Remove legacy yellow/black hazard stripes under view headers */
+.wms-caution-stripe,
+.wms-header-stripe {
+  display: none !important;
+}
+
+/* Universal Responsive Modal Overlay & Dialog */
+.wms-modal-overlay,
+.wms-logout-modal-overlay,
+.saas-modal-overlay {
+  position: fixed !important;
+  inset: 0 !important;
+  padding: 16px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: rgba(0, 0, 0, 0.68) !important;
+  backdrop-filter: blur(8px) !important;
+  z-index: 9999 !important;
+  overflow-y: auto !important;
+  animation: saasFadeIn 0.16s ease-out;
+}
+
+.wms-modal-content,
+.wms-logout-modal,
+.saas-dialog {
+  width: min(460px, calc(100vw - 24px)) !important;
+  max-width: calc(100vw - 24px) !important;
+  max-height: min(88dvh, 760px) !important;
+  display: flex !important;
+  flex-direction: column !important;
+  background: var(--bg-surface) !important;
+  color: var(--text-primary) !important;
+  border: 1px solid var(--border-strong) !important;
+  border-radius: var(--radius-xl) !important;
+  box-shadow: var(--shadow-lg) !important;
+  overflow: hidden !important;
+  margin: auto !important;
+  animation: saasSlideUp 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.wms-modal-content.wide-modal,
+.setup-modal-content.wms-modal-content {
+  width: min(620px, calc(100vw - 24px)) !important;
+  min-width: 0 !important;
+}
+
+.saas-dialog-header {
+  padding: 20px 22px 14px;
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.saas-dialog-title {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.saas-dialog-body {
+  padding: 20px 22px;
+  overflow-y: auto;
+  flex: 1;
+  min-height: 0;
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+.saas-dialog-quote {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  font-size: 0.875rem;
+  word-break: break-word;
+}
+
+.saas-dialog-warning {
+  margin-top: 14px;
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  background: var(--danger-soft);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  color: var(--danger);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.saas-dialog-icon-badge {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--danger-soft);
+  color: var(--danger);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.saas-dialog-footer {
+  padding: 14px 22px;
+  border-top: 1px solid var(--border-subtle);
+  background: var(--bg-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+/* Responsive Admin Table inside modal */
+.wms-modal-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.wms-modal-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.wms-modal-table th {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border-subtle);
+  text-align: left;
+}
+
+.wms-modal-table td {
+  padding: 12px;
+  border-bottom: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  font-size: 0.875rem;
+}
+
+.wms-modal-table tr.is-current-user {
+  background: var(--accent-soft);
+}
+
+/* Responsive Toast / Alert Banner */
+.saas-toast {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 11000;
+  width: max-content;
+  max-width: calc(100vw - 32px);
+  padding: 12px 18px;
+  border-radius: var(--radius-lg);
+  font-size: 0.875rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: var(--shadow-lg);
+  animation: saasToastIn 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.saas-toast-success {
+  background: #14532d;
+  color: #dcfce7;
+  border: 1px solid rgba(34, 197, 94, 0.45);
+}
+
+.saas-toast-error {
+  background: #7f1d1d;
+  color: #fee2e2;
+  border: 1px solid rgba(239, 68, 68, 0.45);
+}
+
+/* Quick Setup Modal inner responsiveness */
+.setup-modal-content.wms-modal-content .setup-form-body {
+  overflow-y: auto;
+  flex: 1;
+  min-height: 0;
+}
+
+.setup-modal-content.wms-modal-content input,
+.setup-modal-content.wms-modal-content select {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+  .wms-modal-overlay,
+  .wms-logout-modal-overlay,
+  .saas-modal-overlay {
+    padding: 10px !important;
+    align-items: flex-end !important;
+  }
+
+  .wms-modal-content,
+  .wms-logout-modal,
+  .saas-dialog,
+  .wms-modal-content.wide-modal,
+  .setup-modal-content.wms-modal-content {
+    width: 100% !important;
+    max-width: 100% !important;
+    max-height: 92dvh !important;
+    border-radius: 16px 16px 12px 12px !important;
+  }
+
+  .saas-dialog-header,
+  .saas-dialog-body,
+  .saas-dialog-footer {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .saas-dialog-footer,
+  .wms-logout-modal-actions {
+    flex-direction: column-reverse;
+  }
+
+  .saas-dialog-footer button,
+  .wms-logout-modal-actions button {
+    width: 100%;
+  }
+
+  .setup-modal-content.wms-modal-content .setup-form-body {
+    padding: 16px !important;
+  }
+}
+
+@keyframes saasFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes saasSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes saasToastIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -10px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+/* ==========================================================================
+   DETAIL MODAL (Warehouses, Shipments, Drivers) — Unified SaaS Dialog
+   ========================================================================== */
+
+.saas-detail-kicker {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  margin-bottom: 2px;
+}
+
+.saas-detail-list {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  background: var(--bg-subtle);
+  overflow: hidden;
+}
+
+.saas-detail-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 11px 14px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.saas-detail-row:last-child {
+  border-bottom: none;
+}
+
+.saas-detail-label {
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.saas-detail-value {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  text-align: right;
+  word-break: break-word;
+}
+
+.saas-detail-value.is-missing {
+  color: var(--danger);
+  font-style: italic;
+}
+
+.saas-pill.is-success {
+  background: var(--success-soft);
+  color: var(--success);
+}
+
+.saas-shipment-preview {
+  position: relative;
+  width: 100%;
+  height: 168px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-elevated);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.saas-shipment-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.saas-shipment-preview-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  backdrop-filter: blur(8px);
+}
+
+.saas-status-section {
+  margin-top: 16px;
+}
+
+.saas-status-segment {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.saas-status-btn {
+  height: 36px;
+  padding: 0 10px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.saas-status-btn:hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.saas-status-btn.is-danger.active {
+  background: var(--danger-soft);
+  border-color: rgba(239, 68, 68, 0.5);
+  color: var(--danger);
+}
+
+.saas-status-btn.is-warning.active {
+  background: var(--accent-soft);
+  border-color: rgba(249, 115, 22, 0.5);
+  color: var(--accent);
+}
+
+.saas-status-btn.is-success.active {
+  background: var(--success-soft);
+  border-color: rgba(34, 197, 94, 0.5);
+  color: var(--success);
+}
+
+@media (max-width: 480px) {
+  .saas-detail-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  .saas-detail-value {
+    text-align: left;
+  }
+
+  .saas-status-segment {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
+   ENTITY CARDS (Shipments, Warehouses, Drivers) + Fixed Photo Framing
+   ========================================================================== */
+
+.saas-empty-state {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 48px 16px;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-lg);
+  background: var(--bg-subtle);
+}
+
+.saas-entity-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  min-width: 0;
+  width: 100%;
+  transition: border-color 0.16s ease, transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.saas-entity-card:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+/* Compact, tight photo box for Shipments */
+.saas-card-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  max-height: 175px;
+  background: var(--bg-elevated);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.saas-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 4px;
+  display: block;
+}
+
+.saas-card-media-badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  backdrop-filter: blur(8px);
+}
+
+.saas-card-body {
+  padding: 12px 14px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.saas-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.saas-card-title-wrap {
+  min-width: 0;
+  flex: 1;
+}
+
+.saas-card-title {
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0;
+  line-height: 1.3;
+  word-break: break-word;
+}
+
+.saas-card-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-md);
+  background: var(--accent-soft);
+  color: var(--accent);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.saas-card-meta-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.saas-card-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  min-width: 0;
+}
+
+.saas-card-meta-row strong {
+  color: var(--text-primary);
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.saas-card-meta-row .is-missing {
+  color: var(--danger);
+  font-style: italic;
+}
+
+.saas-card-truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.saas-card-footer {
+  padding: 10px 14px;
+  border-top: 1px solid var(--border-subtle);
+  background: var(--bg-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.saas-card-footer-info {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.saas-card-footer-info strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.saas-btn-sm {
+  height: 32px !important;
+  padding: 0 12px !important;
+  font-size: 0.8rem !important;
+  flex-shrink: 0;
+}
